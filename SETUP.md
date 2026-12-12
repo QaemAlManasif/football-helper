@@ -1,5 +1,7 @@
 # Set up Football with the Football Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/football-setup](https://qaemdev.com/guides/football-setup)**.
+
 Football puts live football on your XENEON EDGE: scores as they happen, the day's fixtures and results, league tables, your team, and any match in full with its events, stats and line-ups. No account and no API key. The widget needs the Football Helper, a free app for your PC. It fetches the scores once for every copy of the widget and sends the goal alerts.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
