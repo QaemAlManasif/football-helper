@@ -26,4 +26,6 @@ Settings > Apps > Installed apps > **Football Helper** > Uninstall. Its data and
 
 ## Support
 
+[Setup guide](SETUP.md)
+
 https://qaemdev.com
